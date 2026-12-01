@@ -49,7 +49,7 @@ See [here](project/micro_games/F26/test_micro_game/) for a simple example micro 
 
 ## 4. Playing your Micro Game
 
-Open the [project/micro_game/test_selection.tres](project/micro_game/test_selection.tres) in the Inspector and add your `MicroGameInfo` resource to the `Selected Games` property. 
+Open the [project/micro_game/test_selection.tres](project/micro_games/test_selection.tres) in the Inspector and add your `MicroGameInfo` resource to the `Selected Games` property. 
 
 This will make your game show up in the level select menu, and get randomly selected when the game is being played. If you don't want to run a certain game, then remove it from the `Selected Games`.
 
