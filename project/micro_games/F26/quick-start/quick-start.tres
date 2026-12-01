@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="MicroGameInfo" format=3 uid="uid://cf0qif6uhq8q3"]
+
+[ext_resource type="Script" uid="uid://dciiueikp53p7" path="res://main/micro_game_interface/micro_game_info.gd" id="1_3pyvb"]
+[ext_resource type="PackedScene" uid="uid://dtuy2bvmw1q5c" path="res://micro_games/F26/quick-start/quick-start.tscn" id="1_q6enf"]
+
+[resource]
+script = ExtResource("1_3pyvb")
+game_scene = ExtResource("1_q6enf")
+metadata/_custom_type_script = "uid://dciiueikp53p7"
